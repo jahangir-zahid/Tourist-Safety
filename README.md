@@ -1,6 +1,5 @@
 <div align="center">
 
-<!-- Animated SIH Header -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:075985,100:06B6D4&height=220&section=header&text=TOURIST%20SAFETY%20SYSTEM&fontSize=35&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn&desc=SMART%20INDIA%20HACKATHON%20%7C%20SIH25002&descSize=18&descAlignY=58"/>
 
 <br/>
