@@ -36,8 +36,6 @@ The initial SIH submission was a static frontend prototype. This rebuilt version
 
 The goal is to move beyond a visual demonstration and build a more realistic, integrated tourist safety solution.
 
----
-
 ## ◈ Problem Statement
 
 Tourists visiting unfamiliar locations may face safety risks, emergencies, and difficulties accessing timely assistance.
